@@ -1,4 +1,4 @@
-# Julie's portfolio website
+# Julianne Leonard's portfolio website
 
 A static one-page site: `index.html` (layout and design), `projects.js` (all project content), `img/` (images). No build step. GitHub Pages serves it as-is.
 
@@ -13,6 +13,7 @@ A static one-page site: `index.html` (layout and design), `projects.js` (all pro
    - `images`: `["img/tarot-deck/cover.jpg", "Caption"]` lines; the first is the card cover
    - `credit`: optional image credits (required for NASA/ESA images)
 3. Save and upload both the images and `projects.js` to the repository. GitHub Pages updates in a minute or two.
+4. Browsers keep an old copy of `projects.js` for up to 10 minutes. To make changes show immediately, also change the date after `projects.js?v=` near the bottom of `index.html` (any new text works).
 
 To hide a project without deleting it, set `show: false`. To change your email or links, edit `SITE` at the top of `projects.js` (a link with an empty `url` is hidden).
 
