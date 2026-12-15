@@ -19,7 +19,7 @@
     show     false hides the project without deleting it
 */
 window.SITE = {
-  name: "Julie",
+  name: "Julianne Leonard",
   email: "",            // public contact email; leave "" to hide
   links: [
     { name: "Fiverr", note: "Custom Excel calculators", url: "https://www.fiverr.com/jules4thought" },
