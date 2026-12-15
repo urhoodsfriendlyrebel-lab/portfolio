@@ -20,7 +20,7 @@
 */
 window.SITE = {
   name: "Julianne Leonard",
-  email: "",            // public contact email; leave "" to hide
+  email: "jleonard.gemini@gmail.com",            // public contact email; leave "" to hide
   links: [
     { name: "Fiverr", note: "Custom Excel calculators", url: "https://www.fiverr.com/jules4thought" },
     { name: "Upwork", note: "Freelance profile", url: "https://www.upwork.com/freelancers/~018c360ff560940076" },
